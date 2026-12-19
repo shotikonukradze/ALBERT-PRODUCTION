@@ -1,0 +1,98 @@
+{
+  "Episodes/004/town.py": {
+    "bytes": 8884,
+    "sha256": "488628110ca0c73a7ff9ae96378a4e0a2daf47e533d6aea12d489a1496a05941"
+  },
+  "Episodes/004/night.py": {
+    "bytes": 7931,
+    "sha256": "b6480d3d0e292c2b2b4467d178c3b93478f08ee1b5d9ce99b5a203ba629464d4"
+  },
+  "Episodes/004/dial.py": {
+    "bytes": 595,
+    "sha256": "f2b3b16a4eb9ce9b9a47db04c708c4265010095bbbeb2faeaad0ac2af54bac77"
+  },
+  "Episodes/004/clues.py": {
+    "bytes": 7093,
+    "sha256": "e50befa063581d379d6d5013dd9c6f9ef5409d0e6f7886d267c6ffb2338ed8df"
+  },
+  "Episodes/004/finale.py": {
+    "bytes": 2462,
+    "sha256": "4c1d5673bec0111cecb2610ed1265fb3125a83a13f7aff6da2c2d39b8f4714b7"
+  },
+  "Episodes/005/stage.py": {
+    "bytes": 8480,
+    "sha256": "7f479c4e5fdcd420a7dfca7464295a235a65a77c8d285a42c1b2d5dd11e0f4e9"
+  },
+  "Episodes/005/lost.py": {
+    "bytes": 6176,
+    "sha256": "6ab955168989abda91be6098ba18b4dea1d94460dec26950a3776ebcf5021429"
+  },
+  "Episodes/005/journal.py": {
+    "bytes": 7083,
+    "sha256": "5e277c33c86c474ced10f733cfd57430a1f5ca1896c6d88306eaa063b9971204"
+  },
+  "05_Audio/Albert/E06/foley.wav": {
+    "bytes": 41932858,
+    "sha256": "68d56006d0d773c003280419198866a249bafce2d688d1e235fabbe5c23d9957"
+  },
+  "05_Audio/Albert/E06/mix.wav": {
+    "bytes": 31449702,
+    "sha256": "d969cc31b334286d2fcb156a6e1c5b5ef91cfa0ac0ee3046493a28885024ea9a"
+  },
+  "05_Audio/Albert/E06/piano.wav": {
+    "bytes": 41932858,
+    "sha256": "9e85a721c234d03142abcd75ed57b629f5ba2de14dea5c93333e4f1800891f1a"
+  },
+  "05_Audio/Albert/E06/premix.wav": {
+    "bytes": 41932858,
+    "sha256": "de0a5e833750b918d01e343e03a166a2e42952153d4a10e02cb2ea705517f8c3"
+  },
+  "05_Audio/Albert/E06/raw.wav": {
+    "bytes": 10483278,
+    "sha256": "6ffb99f0ac5308bd6bf263d7af7032fe75e614ad98f7b6a151a323ecaf4c7ef3"
+  },
+  "05_Audio/Albert/E06/source.mp3": {
+    "bytes": 1765492,
+    "sha256": "abb2d1c33463861cfcdc7ae4b71e1c195672f0cbeebf82c8eeba3307ef78e96c"
+  },
+  "Episodes/003/paint.py": {
+    "bytes": 5684,
+    "sha256": "8a1aeddc498fca1fd06c8cfea19072008c2868aed6ae4e0990381e36ba8b4461"
+  },
+  "Episodes/003/city.py": {
+    "bytes": 8437,
+    "sha256": "aa15368a0cf04850fe2c1afeb8a84b429fa8803343131a14dbf83a222b1782b6"
+  },
+  "Episodes/003/cast.py": {
+    "bytes": 5541,
+    "sha256": "d07ef3a7d69f75e5a81559956c0cbb9086a77fcfdd4fa0e3b71915e367988c1e"
+  },
+  "Episodes/003/morning.py": {
+    "bytes": 9606,
+    "sha256": "c9af188efebe1b939a5a9c6e9d371e7f07ba8ce9e752fc17d779056d2f439529"
+  },
+  "Episodes/003/evening.py": {
+    "bytes": 10503,
+    "sha256": "aaa619117e01a5fe005e5eafe10e12a65ddf8ae1ef95f20d38663d11c6cc0fe0"
+  },
+  "03_Assets/Albert/acting.py": {
+    "bytes": 8653,
+    "sha256": "bbe37be96c77cf29ec0316e574d9fb9264a6843c40685e7077c91181015e77ad"
+  },
+  "08_Reusable_Tools/cinematic.py": {
+    "bytes": 1706,
+    "sha256": "2fbff4fc7d6f20f0b22670d85ee3c272cdd8ea06a4d4f28d5d1be9c4fdf50eaa"
+  },
+  "08_Reusable_Tools/narration.py": {
+    "bytes": 5151,
+    "sha256": "5a901dfdbbceb80a110e692a83311500e6b960184cea633835596577fb8c369b"
+  },
+  "08_Reusable_Tools/mobile.py": {
+    "bytes": 4497,
+    "sha256": "733891c97dfcdfd78a3dc92b693bdd1d7e66cb099bc68fdd920544b125f28fc8"
+  },
+  "Episodes/006/timing.json": {
+    "bytes": 44789,
+    "sha256": "2865e011b51f6df22df92176bcfcd955f07f886b0ab8be7a2398d7e257713068"
+  }
+}

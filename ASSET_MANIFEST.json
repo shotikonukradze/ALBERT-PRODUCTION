@@ -1,0 +1,67 @@
+{
+  "root": "D:/Astra_Animation_Studio",
+  "backup": "10_Backups/E01-20261212-143030",
+  "assets": [
+    {
+      "file": "03_Assets/Albert/Albert-detective-model.png",
+      "bytes": 2123161,
+      "sha256": "4142f90760e4b7b87159e1e02500940e038a52b713aaaa26de032bc28ca8b36a",
+      "rights": "WonderLoop private references or studio rendition. Keep local."
+    },
+    {
+      "file": "03_Assets/Albert/ALBERT_SHEET.png",
+      "bytes": 1076327,
+      "sha256": "8dafce5762d0f0155d78f9d63cd710e07bfdd5985706667b967515f9473e8377",
+      "rights": "WonderLoop private references or studio rendition. Keep local."
+    },
+    {
+      "file": "03_Assets/Albert/original.png",
+      "bytes": 1134737,
+      "sha256": "d4f3cea0be3f9b35d1717b097fc7cabe5d27635142d2695775eac531077422b4",
+      "rights": "WonderLoop private references or studio rendition. Keep local."
+    },
+    {
+      "file": "03_Assets/fonts/font-license.txt",
+      "bytes": 3859,
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "rights": "DejaVu Sans Bold, see font-license.txt"
+    },
+    {
+      "file": "03_Assets/fonts/georgian-bold.ttf",
+      "bytes": 708920,
+      "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+      "rights": "DejaVu Sans Bold, see font-license.txt"
+    },
+    {
+      "file": "05_Audio/Music.wav",
+      "bytes": 11520044,
+      "sha256": "8f02360d644aff09c4105ddc5bdd3dc608c5d6d2cceb4fa80cc4fde2de45d658",
+      "rights": "Original score"
+    },
+    {
+      "file": "05_Audio/Effects.wav",
+      "bytes": 11520044,
+      "sha256": "8efe3c714d3272bcf6e403190e782fdea8c00f7b6feb728c348800acfe044df4",
+      "rights": "Original synthesis"
+    },
+    {
+      "file": "05_Audio/Mix.wav",
+      "bytes": 11520044,
+      "sha256": "b22b0e7b59c911a2bcf54a945507a80c31ee90350ebbac18fdf03922fbfdfc5b",
+      "rights": "Original music and effects mix"
+    },
+    {
+      "file": "07_Final_Videos/FINAL_VIDEO.mp4",
+      "bytes": 131318775,
+      "sha256": "7fd987c0493195464799ab5c30d4d97e07b5248a667400f3495c5f5eb58d038a",
+      "rights": "Private WonderLoop master"
+    },
+    {
+      "file": "13_Quality_Control/FINAL_VIDEO.jpg",
+      "bytes": 516049,
+      "sha256": "0796ae5c403e55b449105a0a08e369c463a8ec3b93942633059f518d41a53442",
+      "rights": "Private contact proof"
+    }
+  ],
+  "source": "Approved model and matching detective sprite strip from local WonderLoop. Environments, geometry, rig, audio and character poses regenerate from tracked sources. Study footage remains external and excluded."
+}

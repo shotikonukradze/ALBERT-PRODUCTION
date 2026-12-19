@@ -1,0 +1,26 @@
+{
+  "bytes": 14528857,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "duration": "96.000000",
+    "nb_frames": "2880"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "avg_frame_rate": "0/0",
+    "duration": "96.000000",
+    "nb_frames": "4501"
+  },
+  "sha256": "5112069a9be6ce743d303faf16f413906bdaeb2aff0ebe62c1ae964b930b12df",
+  "decoded": true,
+  "master": "ALBERT_VANISHING_HOUSES.mp4",
+  "master_sha256": "7fd45197dc9b50df444d3c7c16bd4fa818dc8becc51b63ed9f50fc79191f2ef7",
+  "preset_sha256": "733891c97dfcdfd78a3dc92b693bdd1d7e66cb099bc68fdd920544b125f28fc8"
+}

@@ -1,0 +1,48 @@
+{
+  "video": {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "r_frame_rate": "60/1",
+    "duration": "60.000000",
+    "bit_rate": "17024229",
+    "nb_frames": "3600"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "r_frame_rate": "0/0",
+    "duration": "60.000000",
+    "bit_rate": "246217",
+    "nb_frames": "2814"
+  },
+  "motion": {
+    "frames_decoded": 3600,
+    "identical_neighbors_at_90x160": 0,
+    "change_min": 0.2376388888888889,
+    "change_mean": 3.2537226004136954,
+    "strongest_changes_s": [
+      4.967,
+      5.083,
+      4.983,
+      5.067,
+      5.0,
+      5.05,
+      5.017,
+      5.033,
+      26.05,
+      59.983
+    ],
+    "min_mean_luma": 0.0
+  },
+  "levels": {
+    "input_i": "-16.04",
+    "input_tp": "-1.99",
+    "input_lra": "3.70",
+    "input_thresh": "-26.32"
+  },
+  "sha256": "27925f332330c9fe3eb578fa2837e09e98d3463c99d2258436f09fd349287fb2"
+}

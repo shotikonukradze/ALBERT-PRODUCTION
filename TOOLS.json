@@ -1,0 +1,22 @@
+{
+  "georgian_cv.zip": {
+    "sha256": "7ae17bceb99903572090c0f2f61d91a123e2f4c8247e262d2cbace657d318d3c",
+    "location": "mfa\\pretrained_models\\acoustic\\georgian_cv.zip"
+  },
+  "georgian_cv.dict": {
+    "sha256": "db4adcec4f54f4b4ea8af75e243fcdeb460b71073c989cc02ce33305410d5466",
+    "location": "mfa\\pretrained_models\\dictionary\\georgian_cv.dict"
+  },
+  "mfa.exe": {
+    "sha256": "4d8c479577961d0c6d940966f7987fbb0d6fc98b80edc03b00ee949dd8c1b3e2",
+    "location": "envs\\mfa\\Scripts\\mfa.exe"
+  },
+  "ffmpeg.EXE": {
+    "sha256": "3ab4a9c404504ebff6662d6a48661db952f88ee7fb7d5949a711cad7a763b2cf",
+    "location": "PATH"
+  },
+  "ffprobe.EXE": {
+    "sha256": "ff181a5b52664aae7a9f673c3a718440706b33511e8a3e38064ff4f21f1a7bed",
+    "location": "PATH"
+  }
+}

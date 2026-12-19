@@ -1,0 +1,66 @@
+{
+  "05_Audio/Albert/E04/foley.wav": {
+    "bytes": 36864058,
+    "sha256": "d25964eaac1485d48fa78060981d988cb59c922f2e6ae28face532ae37ec66df"
+  },
+  "05_Audio/Albert/E04/mix.wav": {
+    "bytes": 27648102,
+    "sha256": "2e131ba04ab2568974d1b3aaeeea191aa5745a5e78d8bde43ab4cc10b4557bac"
+  },
+  "05_Audio/Albert/E04/piano.wav": {
+    "bytes": 36864058,
+    "sha256": "da48eddde7eadfc357bd943122e071cb20bbd9337edcb83d5ec0c23788cd0ddf"
+  },
+  "05_Audio/Albert/E04/premix.wav": {
+    "bytes": 36864058,
+    "sha256": "7efba1a9fd5bb1bfa92726cf01cf51fa62194987c9bf8ceab572fe77a151e8b4"
+  },
+  "05_Audio/Albert/E04/raw.wav": {
+    "bytes": 9116238,
+    "sha256": "014f370e6cd91ae2aaa53885137bce35b10ab1f9c5a161770e519ef708267613"
+  },
+  "05_Audio/Albert/E04/source.mp3": {
+    "bytes": 1537704,
+    "sha256": "286becbc35289615fb15cb66ceb769c8e6562995c4ee9eedbc80ddf6a4e10070"
+  },
+  "Episodes/003/paint.py": {
+    "bytes": 5684,
+    "sha256": "8a1aeddc498fca1fd06c8cfea19072008c2868aed6ae4e0990381e36ba8b4461"
+  },
+  "Episodes/003/city.py": {
+    "bytes": 8437,
+    "sha256": "aa15368a0cf04850fe2c1afeb8a84b429fa8803343131a14dbf83a222b1782b6"
+  },
+  "Episodes/003/cast.py": {
+    "bytes": 5541,
+    "sha256": "d07ef3a7d69f75e5a81559956c0cbb9086a77fcfdd4fa0e3b71915e367988c1e"
+  },
+  "Episodes/003/morning.py": {
+    "bytes": 9606,
+    "sha256": "c9af188efebe1b939a5a9c6e9d371e7f07ba8ce9e752fc17d779056d2f439529"
+  },
+  "Episodes/003/evening.py": {
+    "bytes": 10503,
+    "sha256": "aaa619117e01a5fe005e5eafe10e12a65ddf8ae1ef95f20d38663d11c6cc0fe0"
+  },
+  "03_Assets/Albert/acting.py": {
+    "bytes": 8653,
+    "sha256": "bbe37be96c77cf29ec0316e574d9fb9264a6843c40685e7077c91181015e77ad"
+  },
+  "08_Reusable_Tools/cinematic.py": {
+    "bytes": 1706,
+    "sha256": "2fbff4fc7d6f20f0b22670d85ee3c272cdd8ea06a4d4f28d5d1be9c4fdf50eaa"
+  },
+  "08_Reusable_Tools/narration.py": {
+    "bytes": 5151,
+    "sha256": "5a901dfdbbceb80a110e692a83311500e6b960184cea633835596577fb8c369b"
+  },
+  "08_Reusable_Tools/mobile.py": {
+    "bytes": 4497,
+    "sha256": "733891c97dfcdfd78a3dc92b693bdd1d7e66cb099bc68fdd920544b125f28fc8"
+  },
+  "Episodes/004/timing.json": {
+    "bytes": 40528,
+    "sha256": "74c304596c1c0f6252a1105a632c4484f7963772578f24947446bb1293c6e62b"
+  }
+}

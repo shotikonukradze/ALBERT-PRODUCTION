@@ -1,0 +1,47 @@
+{
+  "deliveries": {
+    "ALBERT_STOP_TIME.mp4": {
+      "sha256": "f774b3c2e9415bcdeb7bad70db072dd55592d0d14a13a3de0b4b4e478999dd18",
+      "bytes": 282795817,
+      "faststart": true,
+      "windows": 45,
+      "max_offset_samples": 8,
+      "minimum_correlation": 0.7014185190200806
+    },
+    "ALBERT_STOP_TIME_Mobile_720p.mp4": {
+      "sha256": "fdc2dbec912acaf8332367b0d057f6a5d981f29855941bfd6baadd5533e8c503",
+      "bytes": 14490443,
+      "faststart": true,
+      "windows": 45,
+      "max_offset_samples": 8,
+      "minimum_correlation": 0.7005752921104431
+    }
+  },
+  "shot_count": 19,
+  "review_frames": [
+    0.8,
+    3.77,
+    6.98,
+    9.82,
+    11.89,
+    16.27,
+    21.52,
+    25.67,
+    32.49,
+    38.45,
+    44.07,
+    48.7,
+    53.86,
+    59.69,
+    64.53,
+    65.29,
+    67.19,
+    69.22,
+    73.66,
+    76.2,
+    80.55,
+    84.54,
+    86.68,
+    88.25
+  ]
+}

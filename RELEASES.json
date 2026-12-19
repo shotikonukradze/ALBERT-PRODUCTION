@@ -1,0 +1,32 @@
+{
+  "episode-001": {
+    "name": "FINAL_VIDEO_V3_VOICED.mp4",
+    "size": 136578598,
+    "sha256": "ada9491681b5b170b95bde48be6763fab108e4cbf98dbd5718674f787c66bfcf"
+  },
+  "episode-002": {
+    "name": "EP02_EARTH_ROTATION.mp4",
+    "size": 129626761,
+    "sha256": "27925f332330c9fe3eb578fa2837e09e98d3463c99d2258436f09fd349287fb2"
+  },
+  "episode-003": {
+    "name": "ALBERT_STOP_TIME.mp4",
+    "size": 282795817,
+    "sha256": "f774b3c2e9415bcdeb7bad70db072dd55592d0d14a13a3de0b4b4e478999dd18"
+  },
+  "episode-004": {
+    "name": "ALBERT_VANISHING_HOUSES.mp4",
+    "size": 310037504,
+    "sha256": "7fd45197dc9b50df444d3c7c16bd4fa818dc8becc51b63ed9f50fc79191f2ef7"
+  },
+  "episode-005": {
+    "name": "ALBERT_VANISHING_CITY_PART_2.mp4",
+    "size": 399096984,
+    "sha256": "7d5d912d3e1b2fbd4a19405e57305386dc6601138c04bc0165182ab2bd93765f"
+  },
+  "episode-006": {
+    "name": "ALBERT_PART_3.mp4",
+    "size": 354050341,
+    "sha256": "8d2ddfb797ede9a400b62953c229069a249afc95e70dc43eb36aaccbbc05ba84"
+  }
+}

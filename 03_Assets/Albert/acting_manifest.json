@@ -1,0 +1,252 @@
+[
+ {
+  "id": 1,
+  "channel": "emotion",
+  "name": "neutral"
+ },
+ {
+  "id": 2,
+  "channel": "emotion",
+  "name": "curious"
+ },
+ {
+  "id": 3,
+  "channel": "emotion",
+  "name": "happy"
+ },
+ {
+  "id": 4,
+  "channel": "emotion",
+  "name": "surprised"
+ },
+ {
+  "id": 5,
+  "channel": "emotion",
+  "name": "shocked"
+ },
+ {
+  "id": 6,
+  "channel": "emotion",
+  "name": "confused"
+ },
+ {
+  "id": 7,
+  "channel": "emotion",
+  "name": "skeptical"
+ },
+ {
+  "id": 8,
+  "channel": "emotion",
+  "name": "thoughtful"
+ },
+ {
+  "id": 9,
+  "channel": "emotion",
+  "name": "concentrated"
+ },
+ {
+  "id": 10,
+  "channel": "emotion",
+  "name": "concerned"
+ },
+ {
+  "id": 11,
+  "channel": "emotion",
+  "name": "excited"
+ },
+ {
+  "id": 12,
+  "channel": "emotion",
+  "name": "serious"
+ },
+ {
+  "id": 13,
+  "channel": "eyes",
+  "name": "camera"
+ },
+ {
+  "id": 14,
+  "channel": "eyes",
+  "name": "left"
+ },
+ {
+  "id": 15,
+  "channel": "eyes",
+  "name": "right"
+ },
+ {
+  "id": 16,
+  "channel": "eyes",
+  "name": "up"
+ },
+ {
+  "id": 17,
+  "channel": "eyes",
+  "name": "down"
+ },
+ {
+  "id": 18,
+  "channel": "eyes",
+  "name": "track"
+ },
+ {
+  "id": 19,
+  "channel": "eyes",
+  "name": "near"
+ },
+ {
+  "id": 20,
+  "channel": "eyes",
+  "name": "distant"
+ },
+ {
+  "id": 21,
+  "channel": "eyes",
+  "name": "blink"
+ },
+ {
+  "id": 22,
+  "channel": "eyes",
+  "name": "aperture"
+ },
+ {
+  "id": 23,
+  "channel": "speech",
+  "name": "rest"
+ },
+ {
+  "id": 24,
+  "channel": "speech",
+  "name": "open"
+ },
+ {
+  "id": 25,
+  "channel": "speech",
+  "name": "round"
+ },
+ {
+  "id": 26,
+  "channel": "speech",
+  "name": "wide"
+ },
+ {
+  "id": 27,
+  "channel": "speech",
+  "name": "narrow"
+ },
+ {
+  "id": 28,
+  "channel": "speech",
+  "name": "closed"
+ },
+ {
+  "id": 29,
+  "channel": "speech",
+  "name": "teeth"
+ },
+ {
+  "id": 30,
+  "channel": "speech",
+  "name": "fricative"
+ },
+ {
+  "id": 31,
+  "channel": "speech",
+  "name": "emphasis"
+ },
+ {
+  "id": 32,
+  "channel": "speech",
+  "name": "question"
+ },
+ {
+  "id": 33,
+  "channel": "head",
+  "name": "nod"
+ },
+ {
+  "id": 34,
+  "channel": "head",
+  "name": "shake"
+ },
+ {
+  "id": 35,
+  "channel": "head",
+  "name": "tilt"
+ },
+ {
+  "id": 36,
+  "channel": "head",
+  "name": "over_shoulder"
+ },
+ {
+  "id": 37,
+  "channel": "head",
+  "name": "to_camera"
+ },
+ {
+  "id": 38,
+  "channel": "head",
+  "name": "to_world"
+ },
+ {
+  "id": 39,
+  "channel": "head",
+  "name": "lower"
+ },
+ {
+  "id": 40,
+  "channel": "head",
+  "name": "raise"
+ },
+ {
+  "id": 41,
+  "channel": "gesture",
+  "name": "point"
+ },
+ {
+  "id": 42,
+  "channel": "gesture",
+  "name": "explain"
+ },
+ {
+  "id": 43,
+  "channel": "gesture",
+  "name": "open_hands"
+ },
+ {
+  "id": 44,
+  "channel": "gesture",
+  "name": "think"
+ },
+ {
+  "id": 45,
+  "channel": "gesture",
+  "name": "inspect"
+ },
+ {
+  "id": 46,
+  "channel": "gesture",
+  "name": "throw"
+ },
+ {
+  "id": 47,
+  "channel": "gesture",
+  "name": "catch"
+ },
+ {
+  "id": 48,
+  "channel": "gesture",
+  "name": "walk"
+ },
+ {
+  "id": 49,
+  "channel": "gesture",
+  "name": "react"
+ },
+ {
+  "id": 50,
+  "channel": "gesture",
+  "name": "recover"
+ }
+]

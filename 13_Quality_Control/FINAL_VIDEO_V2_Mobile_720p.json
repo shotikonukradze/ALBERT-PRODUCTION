@@ -1,0 +1,26 @@
+{
+  "bytes": 14547765,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "duration": "60.000000",
+    "nb_frames": "1800"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "avg_frame_rate": "0/0",
+    "duration": "60.000000",
+    "nb_frames": "2814"
+  },
+  "sha256": "68a6929cc07667aaf56bfda8770a961a4a36f1d7051446fa8c9a2652fd163379",
+  "decoded": true,
+  "master": "FINAL_VIDEO_V2.mp4",
+  "master_sha256": "3028d56aa2f451b9599087d197ecc48031e54cd5c108c8dc3c3d1bde7b38c6dd",
+  "preset_sha256": "de5831fa4db55edc0fb0a5b535c474346964f3eb4305bc4827407266b2d36e13"
+}

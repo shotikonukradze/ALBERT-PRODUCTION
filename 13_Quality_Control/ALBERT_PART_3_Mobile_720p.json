@@ -1,0 +1,26 @@
+{
+  "bytes": 14612399,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "duration": "109.200000",
+    "nb_frames": "3276"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "avg_frame_rate": "0/0",
+    "duration": "109.200000",
+    "nb_frames": "5120"
+  },
+  "sha256": "fa45a8bba787ec6a008cd97b2080e00ef7a8dafdfbdd9a72b03d9184420c43e6",
+  "decoded": true,
+  "master": "ALBERT_PART_3.mp4",
+  "master_sha256": "8d2ddfb797ede9a400b62953c229069a249afc95e70dc43eb36aaccbbc05ba84",
+  "preset_sha256": "733891c97dfcdfd78a3dc92b693bdd1d7e66cb099bc68fdd920544b125f28fc8"
+}

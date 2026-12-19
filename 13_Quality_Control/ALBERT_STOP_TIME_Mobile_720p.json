@@ -1,0 +1,26 @@
+{
+  "bytes": 14490443,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "duration": "88.400000",
+    "nb_frames": "2652"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "avg_frame_rate": "0/0",
+    "duration": "88.400000",
+    "nb_frames": "4145"
+  },
+  "sha256": "fdc2dbec912acaf8332367b0d057f6a5d981f29855941bfd6baadd5533e8c503",
+  "decoded": true,
+  "master": "ALBERT_STOP_TIME.mp4",
+  "master_sha256": "f774b3c2e9415bcdeb7bad70db072dd55592d0d14a13a3de0b4b4e478999dd18",
+  "preset_sha256": "733891c97dfcdfd78a3dc92b693bdd1d7e66cb099bc68fdd920544b125f28fc8"
+}

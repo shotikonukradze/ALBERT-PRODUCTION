@@ -1,0 +1,19 @@
+# Episode 02 • current studio
+Open ASTRA.cmd on D. A plays the Earth master, B plays the phone copy and 2 starts the next brief at 003. Preserve both previous episodes. Check Episodes/002/README.md, RESEARCH.md and alignment.json before editing. Keep the recorded take on D. Never run alignment again for this take.
+
+From the root use 09_Cache/venv/Scripts/python.exe with Episodes/002/build.py sheet 0 17.62 19 22.72 38.55 46 53 56 for framing. Option C remixes, checks the 12 cached five-second takes and verifies the master and phone version. For a phone-only retry run 08_Reusable_Tools/mobile.py 07_Final_Videos/EP02_EARTH_ROTATION.mp4 with that Python. Check 13_Quality_Control for both receipts. The local 10_Backups/E02 directory holds the media manifest and backups. Keep Episode 01 recovery notes below.
+
+# Resume without redoing production
+1. Open D:\Astra_Animation_Studio in Codex. This is the Git root. Read PROGRESS.md first. Select only the relevant project skill. The approved outfit lives in 03_Assets/Albert/Albert-detective-model.png and original.png. The 3D rig is rig.py. The turnarounds regenerate with launcher option 6.
+2. The first episode is complete in 07_Final_Videos/FINAL_VIDEO.mp4. Keep it in place. For a new story, open ASTRA.cmd and choose 2. Use Episodes/001.json for schema and 12_Templates/NEW_EPISODE.md for the next project. No need to reanalyze the original screen capture.
+3. For E01, run ASTRA.cmd option 3 to resume rendering and regenerate the score, MP4 and QA. Cache fingerprint 874ea1f91137cf62 contains twelve five-second sections in 09_Cache. A repeat run reused 12/12. A crash leaves working.mp4 uncommitted and the next run restarts that section. To repair a corrupt closed section, move only that section aside in the local cache and rerun. See PRODUCTION_PIPELINE.md for targeted previews.
+4. To restore media, consult ASSET_MANIFEST.json, copy matching relative files from its backup folder, verify their SHA-256s and preserve newer versions. The local Git bundle in 10_Backups/studio.bundle contains the source history. The remote carries source only. Python 3.12 and FFmpeg/FFprobe with NVENC must be on PATH. When the virtual environment is absent the launcher recreates it on D from requirements.lock. Restoring from source alone can regenerate the film and rig sheet. Recover original illustrated reference images from the local backup.
+5. No narration is embedded. Use 02_Scripts/001_KA.srt, keep the recording local as 05_Audio/Voice.wav and select option 4 for a separate voice mix. Check pronunciation, peaks and the new export before any release. No public sharing is configured.
+
+## 1.1 · Preferred Saturn cut
+Use ASTRA.cmd 7 to watch or 8 to resume and verify FINAL_VIDEO_V2.mp4. The parent FINAL_VIDEO.mp4 must match the original QA hash. Restore it from backup if needed. 08_Reusable_Tools/saturn_v2.py reads Episodes/001_v2.json and regenerates the V2 script, SRT and storyboard. Leave the V1 source and rig unchanged. For new stories choose option 2. The four top-level guides are included automatically.
+
+Mobile export follows verify.py automatically. For preview-only recovery run 08_Reusable_Tools/mobile.py with the finished MP4 path using the studio Python. The mobile receipt is under 13_Quality_Control and the phone copy is under 06_Previews.
+
+## Preferred master · Saturn V3
+Use ASTRA.cmd option 9. Run 08_Reusable_Tools/narration.py, check_voice.py and voice_finish.py in that order with the studio Python for a deliberate V3 rebuild. The last command runs export verification and mobile compression. The 05_Audio/Albert folder contains the local source and V3 stems. 10_Backups/E01-V3 contains a checked backup of the recording, aligned raw stem, master and preview. Restore V2 before repairing its captions. For further edits preserve all three deliveries by choosing V4 paths. Never use the V1 voice menu to create V3.

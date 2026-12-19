@@ -1,0 +1,26 @@
+{
+  "bytes": 14430231,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "duration": "60.000000",
+    "nb_frames": "1800"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "avg_frame_rate": "0/0",
+    "duration": "60.000000",
+    "nb_frames": "2814"
+  },
+  "sha256": "7468187d7741f4030798d7b121e0f09fa9c174180d1fbf073445a030ce1bcd89",
+  "decoded": true,
+  "master": "EP02_EARTH_ROTATION.mp4",
+  "master_sha256": "27925f332330c9fe3eb578fa2837e09e98d3463c99d2258436f09fd349287fb2",
+  "preset_sha256": "733891c97dfcdfd78a3dc92b693bdd1d7e66cb099bc68fdd920544b125f28fc8"
+}
